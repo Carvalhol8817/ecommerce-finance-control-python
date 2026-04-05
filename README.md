@@ -1,4 +1,4 @@
-# Sistema Financeiro para E-commerce
+# Sistema Financeiro para E-commerce com Python e SQLite
 
 Projeto desenvolvido em Python para controle financeiro de vendas em e-commerce.
 
